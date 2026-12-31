@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Software Developer",
+    "role_category": "Software Developer",
+    "company": "SkillBridge Preset",
+    "description_text": "We are seeking a Software Developer to design, build, test, and maintain reliable backend and full-stack applications. Required skills include Python or Java, JavaScript, SQL, Data Structures & Algorithms, OOP, REST APIs, Git, and Unit Testing. Candidates should understand Database Design, System Design, and Agile & Scrum workflows. Familiarity with Docker, CI/CD, and Cloud Computing is a strong plus. Strong Problem Solving, Communication, and Teamwork are essential.",
+    "required_skills": ["Python", "JavaScript", "SQL", "Data Structures & Algorithms", "OOP", "REST APIs", "Git", "Unit Testing"],
+    "optional_skills": ["Docker", "CI/CD", "System Design", "Cloud Computing", "TypeScript", "Redis"],
+    "soft_skills": ["Problem Solving", "Communication", "Teamwork", "Agile & Scrum"],
+    "tools": ["Git", "Docker", "PostgreSQL"],
+    "experience_requirements": ["0-2 years of software development experience or strong academic project portfolio"],
+    "education_requirements": ["Bachelor's degree in Computer Science, Software Engineering, or equivalent practical experience"]
+  },
+  {
+    "title": "Data Scientist",
+    "role_category": "Data Scientist",
+    "company": "SkillBridge Preset",
+    "description_text": "Join our applied analytics team as a Data Scientist to uncover predictive insights and build production ML models. Required technical skills: Python, SQL, Machine Learning, Statistical Analysis, Data Visualization, Feature Engineering, and Model Evaluation. Experience with Deep Learning, Scikit-learn, Pandas, and NumPy is highly valued. Nice to have: NLP, PyTorch, MLOps, and Cloud Computing. Requires strong Communication, Problem Solving, and Stakeholder Management.",
+    "required_skills": ["Python", "SQL", "Machine Learning", "Statistical Analysis", "Data Visualization", "Feature Engineering", "Model Evaluation", "Deep Learning"],
+    "optional_skills": ["Scikit-learn", "Natural Language Processing", "PyTorch", "MLOps", "Probability", "Git"],
+    "soft_skills": ["Communication", "Problem Solving", "Stakeholder Management"],
+    "tools": ["Pandas", "NumPy", "Scikit-learn", "Git"],
+    "experience_requirements": ["1-3 years analyzing datasets and building predictive ML models (internships/projects accepted)"],
+    "education_requirements": ["B.S. or M.S. in Data Science, Statistics, Computer Science, or quantitative field"]
+  },
+  {
+    "title": "Data Analyst",
+    "role_category": "Data Analyst",
+    "company": "SkillBridge Preset",
+    "description_text": "We are hiring a Data Analyst to transform business data into clear KPI dashboards and actionable recommendations. Required skills: SQL, Excel, Data Analysis, Data Visualization, Data Cleaning, Statistical Analysis, and Power BI or Tableau. Experience with Python, Pandas, ETL, and Data Warehousing is optional. Strong Communication, Business Intelligence acumen, and Stakeholder Management required.",
+    "required_skills": ["SQL", "Excel", "Data Analysis", "Data Visualization", "Data Cleaning", "Statistical Analysis", "Power BI", "Business Intelligence"],
+    "optional_skills": ["Tableau", "Python", "Pandas", "ETL", "Data Warehousing", "R"],
+    "soft_skills": ["Communication", "Stakeholder Management", "Problem Solving"],
+    "tools": ["Excel", "Power BI", "Tableau", "SQL"],
+    "experience_requirements": ["0-2 years working with spreadsheets, SQL queries, and KPI reporting dashboards"],
+    "education_requirements": ["Bachelor's degree in Analytics, Economics, Mathematics, Business, or CS"]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "role_category": "Machine Learning Engineer",
+    "company": "SkillBridge Preset",
+    "description_text": "Build, optimize, and deploy scalable ML models in production. Core required skills: Python, Machine Learning, Deep Learning, PyTorch, Scikit-learn, Feature Engineering, Model Evaluation, MLOps, Docker, and FastAPI. Bonus skills: Kubernetes, AWS, CI/CD, Natural Language Processing, and Linear Algebra. Strong Problem Solving, Git workflow discipline, and Teamwork are expected.",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "PyTorch", "Scikit-learn", "Feature Engineering", "Model Evaluation", "MLOps", "Docker", "FastAPI"],
+    "optional_skills": ["Kubernetes", "AWS", "CI/CD", "Natural Language Processing", "Linear Algebra", "TensorFlow"],
+    "soft_skills": ["Problem Solving", "Teamwork", "Communication"],
+    "tools": ["Docker", "Git", "PyTorch", "FastAPI"],
+    "experience_requirements": ["1-3 years building and deploying end-to-end ML pipelines"],
+    "education_requirements": ["Bachelor's or Master's in Computer Science, AI, Machine Learning, or related field"]
+  },
+  {
+    "title": "Web Developer",
+    "role_category": "Web Developer",
+    "company": "SkillBridge Preset",
+    "description_text": "Create fast, accessible, responsive modern web applications end-to-end. Required skills: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Node.js, REST APIs, and Git. Experience with Next.js, PostgreSQL, Express.js, Authentication, and Unit Testing is optional but advantageous. Must demonstrate Responsive Design craft, Communication, and Agile & Scrum collaboration.",
+    "required_skills": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "Node.js", "REST APIs", "Responsive Design", "Git"],
+    "optional_skills": ["Next.js", "PostgreSQL", "Express.js", "MongoDB", "Authentication", "Unit Testing", "Docker"],
+    "soft_skills": ["Communication", "Teamwork", "Agile & Scrum", "Problem Solving"],
+    "tools": ["Git", "React", "Node.js", "Tailwind CSS"],
+    "experience_requirements": ["0-2 years shipping responsive frontend or full-stack web projects"],
+    "education_requirements": ["Bachelor's in Computer Science or equivalent self-taught portfolio"]
+  },
+  {
+    "title": "AI Engineer",
+    "role_category": "AI Engineer",
+    "company": "SkillBridge Preset",
+    "description_text": "Architect next-generation intelligent products powered by foundation models and applied NLP. Required skills: Python, Generative AI, Large Language Models, RAG, Prompt Engineering, Natural Language Processing, LangChain, FastAPI, and Hugging Face. Optional skills include PyTorch, Deep Learning, MLOps, Docker, AWS, and Vector Databases. Requires sharp Problem Solving and Communication.",
+    "required_skills": ["Python", "Generative AI", "Large Language Models", "RAG", "Prompt Engineering", "Natural Language Processing", "LangChain", "FastAPI", "Hugging Face"],
+    "optional_skills": ["PyTorch", "Deep Learning", "MLOps", "Docker", "AWS", "REST APIs"],
+    "soft_skills": ["Problem Solving", "Communication", "Teamwork"],
+    "tools": ["Python", "Hugging Face", "LangChain", "Docker"],
+    "experience_requirements": ["1-2 years building LLM applications, semantic search, or NLP systems"],
+    "education_requirements": ["Bachelor's or Master's in CS, AI, Data Science, or equivalent proven projects"]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "role_category": "Cybersecurity Analyst",
+    "company": "SkillBridge Preset",
+    "description_text": "Protect enterprise systems by monitoring alerts, hunting threats, and responding to security incidents. Required skills: Cybersecurity Fundamentals, Network Security, Networking, SIEM, Incident Response, Threat Intelligence, Linux, and Authentication. Desirable skills: Cloud Security, OWASP, Penetration Testing, Python, and Bash scripting. Strong analytical Problem Solving and Communication required.",
+    "required_skills": ["Cybersecurity Fundamentals", "Network Security", "Networking", "SIEM", "Incident Response", "Threat Intelligence", "Linux", "Authentication"],
+    "optional_skills": ["Cloud Security", "OWASP", "Penetration Testing", "Python", "Bash", "Monitoring & Logging"],
+    "soft_skills": ["Problem Solving", "Communication", "Time Management"],
+    "tools": ["Linux", "SIEM", "Python"],
+    "experience_requirements": ["0-2 years in SOC monitoring, IT security, or hands-on labs/CTFs"],
+    "education_requirements": ["Bachelor's in Cybersecurity, Information Technology, CS, or Security+ certification"]
+  },
+  {
+    "title": "Cloud Engineer",
+    "role_category": "Cloud Engineer",
+    "company": "SkillBridge Preset",
+    "description_text": "Design and operate secure, scalable cloud infrastructure across modern platforms. Required skills: Cloud Computing, AWS, Linux, Networking, Docker, Kubernetes, Terraform, CI/CD, and Cloud Security. Nice to have: Azure, GCP, Python, Bash, Monitoring & Logging, and System Design. Strong Teamwork and Communication skills are key.",
+    "required_skills": ["Cloud Computing", "AWS", "Linux", "Networking", "Docker", "Kubernetes", "Terraform", "CI/CD", "Cloud Security"],
+    "optional_skills": ["Azure", "GCP", "Python", "Bash", "Monitoring & Logging", "System Design"],
+    "soft_skills": ["Communication", "Teamwork", "Problem Solving"],
+    "tools": ["AWS", "Docker", "Kubernetes", "Terraform", "Linux"],
+    "experience_requirements": ["1-3 years managing cloud environments or containerized deployments"],
+    "education_requirements": ["Bachelor's in CS, IT, or Cloud Architecture certification"]
+  },
+  {
+    "title": "DevOps Engineer",
+    "role_category": "DevOps Engineer",
+    "company": "SkillBridge Preset",
+    "description_text": "Accelerate software delivery and platform reliability through automation and observability. Required skills: Linux, Git, Docker, Kubernetes, CI/CD, Terraform, Bash, Cloud Computing, and Monitoring & Logging. Optional skills: AWS, Azure, Python, Go, Microservices, and OWASP (DevSecOps). Collaborative Agile & Scrum mindset and calm incident troubleshooting essential.",
+    "required_skills": ["Linux", "Git", "Docker", "Kubernetes", "CI/CD", "Terraform", "Bash", "Cloud Computing", "Monitoring & Logging"],
+    "optional_skills": ["AWS", "Azure", "Python", "Go", "Microservices", "OWASP"],
+    "soft_skills": ["Problem Solving", "Teamwork", "Agile & Scrum", "Communication"],
+    "tools": ["Git", "Docker", "Kubernetes", "Terraform", "Linux"],
+    "experience_requirements": ["1-3 years operating CI/CD pipelines, containers, and production infrastructure"],
+    "education_requirements": ["Bachelor's in Computer Science, Engineering, or equivalent experience"]
+  },
+  {
+    "title": "Business Analyst",
+    "role_category": "Business Analyst",
+    "company": "SkillBridge Preset",
+    "description_text": "Bridge business strategy and technical execution through clear requirements and data-backed insights. Required skills: Requirements Gathering, SQL, Excel, Business Intelligence, Data Analysis, Data Visualization, Power BI, and Stakeholder Management. Helpful extras: Tableau, Statistical Analysis, Agile & Scrum, and Database Design. Exceptional Communication, Problem Solving, and Time Management are mandatory.",
+    "required_skills": ["Requirements Gathering", "SQL", "Excel", "Business Intelligence", "Data Analysis", "Data Visualization", "Power BI", "Stakeholder Management"],
+    "optional_skills": ["Tableau", "Statistical Analysis", "Database Design", "Data Cleaning", "Python"],
+    "soft_skills": ["Communication", "Agile & Scrum", "Problem Solving", "Time Management"],
+    "tools": ["Excel", "Power BI", "Tableau", "SQL"],
+    "experience_requirements": ["0-2 years supporting requirements, process mapping, and KPI reporting"],
+    "education_requirements": ["Bachelor's in Business, Management, Economics, Information Systems, or related field"]
+  }
+]

@@ -1,0 +1,32 @@
+Aarav Sharma
+Email: aarav.sharma@skillbridge.demo | Phone: +91 98765 43210 | GitHub: github.com/aaravsharma
+
+SUMMARY
+Final-year Computer Science student passionate about Python, SQL, analytics, and building clean data-driven applications. Strong foundation in data wrangling, visualization, and teamwork. Looking for a Data Scientist or Data Analyst role to deliver measurable impact.
+
+EDUCATION
+B.Tech in Computer Science and Engineering — National Institute of Technology (2022 – 2026) | CGPA: 8.6/10
+Higher Secondary Certificate (Mathematics & Computer Science) — 2022
+
+TECHNICAL SKILLS
+Languages: Python, SQL, HTML, CSS, JavaScript
+Data & Analytics: Pandas, NumPy, Data Visualization, Matplotlib, Seaborn, Excel, Data Cleaning
+Databases: MySQL, SQLite, PostgreSQL
+Tools & Practices: Git, GitHub, Communication, Problem Solving, Teamwork, Agile
+
+PROJECTS
+1. Retail Sales Forecasting Dashboard
+- Cleaned and analyzed 120,000+ transaction rows using Python, Pandas, and SQL queries in PostgreSQL.
+- Built interactive visual dashboards highlighting seasonal revenue trends and top customer segments.
+- Presented findings to faculty mentors improving stakeholder understanding of inventory planning.
+
+2. Student Performance Explorer
+- Extracted academic attendance and grade metrics from spreadsheets (Excel) and automated reporting with Python.
+- Created exploratory data analysis notebooks with Seaborn charts and descriptive statistics.
+- Collaborated in a 3-member Agile team using Git and GitHub pull requests.
+
+EXPERIENCE
+Data Analytics Intern — InsightLabs (May 2025 – July 2025)
+- Wrote optimized SQL queries to aggregate weekly KPI metrics across customer acquisition funnels.
+- Automated CSV data cleaning pipelines with Python and Pandas, saving 6 hours of manual work weekly.
+- Documented dashboards and communicated key insights clearly to product leads.
